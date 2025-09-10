@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+
+    <!-- tailwind css  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            background-color: rgba(223, 239, 223, 0.244);
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+
+
+
+        <div class="grid grid-cols-2 md:grid-cols-2 gap-2">
+            <div>
+                <h1 class="text-center p-10 text-3xl font-bold text-green-900">Add Employee</h1>
+                <form class="max-w-md mx-auto border-1 p-10 rounded-lg">
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input id="EmployeeId"
+                            class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:border-gray-600 dark:focus:border-green-500 focus:outline-none focus:ring-0 focus:border-green-600 peer"
+                            placeholder=" " required />
+                        <label for="Employee Id"
+                            class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-green-800 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-green-600 peer-focus:dark:text-green-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Employee
+                            Id
+                        </label>
+                    </div>
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input id="employeeName"
+                            class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:border-gray-600 dark:focus:border-green-500 focus:outline-none focus:ring-0 focus:border-green-600 peer"
+                            placeholder=" " required />
+                        <label for="floating_email"
+                            class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-green-800 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-green-600 peer-focus:dark:text-green-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Employee
+                            Name
+                        </label>
+                    </div>
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input id="employeeAddress"
+                            class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:border-gray-600 dark:focus:border-green-500 focus:outline-none focus:ring-0 focus:border-green-600 peer"
+                            placeholder=" " required />
+                        <label for="floating_email"
+                            class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-green-800 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-green-600 peer-focus:dark:text-green-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Employee
+                            Address
+                        </label>
+                    </div>
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input id="employeeDesignation"
+                            class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:border-gray-600 dark:focus:border-green-500 focus:outline-none focus:ring-0 focus:border-green-600 peer"
+                            placeholder=" " required />
+                        <label for="floating_email"
+                            class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-green-800 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-green-600 peer-focus:dark:text-green-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Employee
+                            Designation
+                        </label>
+                    </div>
+                    <div class="relative z-0 w-full mb-5 group">
+                        
+                        <input id="employeeSalary"
+                            class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:border-gray-600 dark:focus:border-green-500 focus:outline-none focus:ring-0 focus:border-green-600 peer"
+                            placeholder=" " required />
+                        <label for="floating_email"
+                            class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-green-800 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-green-600 peer-focus:dark:text-green-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Employee
+                            Salary
+                        </label>
+                    </div>
+
+                    <button onclick="addEmployee()" type="submit"
+                        class="text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">Submit</button>
+                </form>
+            </div>
+
+
+            <div>
+                <h1 class="text-center p-10 text-3xl font-bold text-green-900">Search Employee</h1>
+
+                <form class="max-w-md mx-auto">
+                    <label for="default-search" class="mb-2 text-sm font-medium text-gray-900 sr-only ">Search</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+                            <svg class="w-4 h-4 text-gray-500 dark:text-green-800" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" />
+                            </svg>
+                        </div>
+                        <input type="search" id="employeeSearch"
+                            class="block w-full p-4 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-green-500 focus:border-green-500 dark:bg-gray-100 dark:border-gray-600 dark:placeholder-gray-400 dark:text-dark dark:focus:ring-green-500 dark:focus:border-green-500"
+                            placeholder="Search" required />
+                        <button onclick="searchEmployee()" type="button"
+                            class="text-white absolute end-2.5 bottom-2.5 bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-4 py-2 dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">Search</button>
+                    </div>
+                    <div id="result">
+
+
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+    </section>
+
+    <script>
+        function addEmployee() {
+            const employee = {
+                id: EmployeeId.value,
+                name: employeeName.value,
+                address: employeeAddress.value,
+                designation: employeeDesignation.value,
+                salary: employeeSalary.value
+
+            }
+            console.log(employee);
+            if (employee.id == '' || employee.name == '' || employee.address == '' || employee.designation == '' || employee.salary == '') {
+                alert('fill the form')
+            }
+            else {
+                if (employee.id in localStorage) {
+                    alert('employee is already existing')
+                }
+                else {
+                    localStorage.setItem(employee.id, JSON.stringify(employee))
+                    alert('Employee added successfuly....')
+                }
+            }
+
+        }
+        function searchEmployee() {
+            let searchKey = employeeSearch.value
+            console.log(searchKey);
+            if (searchKey in localStorage) {
+                let empDetails = JSON.parse(localStorage.getItem(searchKey))
+                console.log(empDetails);
+                result.innerHTML = `
+                
+               <a href="#"
+                            class="block max-w-sm p-6 mt-10 bg-white border border-gray-200 rounded-lg shadow-sm dark:border-gray-700">
+
+                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-green-700">Employee
+                                Details</h5>
+                            <p class="font-normal text-gray-700 dark:text-green-800">ID : ${empDetails.id}</p>
+                            <p class="font-normal text-gray-700 dark:text-green-800">Name : ${empDetails.name}</p>
+                            <p class="font-normal text-gray-700 dark:text-green-800">Address : ${empDetails.address}</p>
+                            <p class="font-normal text-gray-700 dark:text-green-800">Designation :
+                                ${empDetails.designation}</p>
+                            <p class="font-normal text-gray-700 dark:text-green-800">Salary : ${empDetails.salary}</p>
+                        </a>
+                `
+
+
+            }
+            else {
+                alert('not found')
+            }
+
+        }
+
+    </script>
+</body>
+
+</html>
